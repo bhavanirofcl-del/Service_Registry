@@ -13,7 +13,7 @@ public class ServiceRegistryApplication {
 
 		SpringApplication.run(ServiceRegistryApplication.class, args);
 
-
+		System.out.println("all will be done");
 
 	}
 
